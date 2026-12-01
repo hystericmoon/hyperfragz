@@ -8,3 +8,4 @@ keystore/
 keystore.properties
 dist/
 .DS_Store
+PROGRESS.md

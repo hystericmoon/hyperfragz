@@ -64,7 +64,7 @@ android {
     testOptions.unitTests.isIncludeAndroidResources = true
 }
 
-// Golden images live next to the tests; see "Screenshot tests" in CLAUDE.md.
+// Golden images live next to the tests; see "Testing" in AGENTS.md.
 roborazzi {
     outputDir.set(file("src/test/screenshots"))
 }

@@ -1,6 +1,6 @@
 # On pull requests that touch the page scripts or saved pages: run extract.js and
 # bridge.js against every page in tools/pages/saved/ (offline) and compare with
-# the expected JSON. See "Saved pages" in CLAUDE.md.
+# the expected JSON. See "Saved pages" in AGENTS.md.
 name: Saved pages
 
 on:
